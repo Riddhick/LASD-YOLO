@@ -1,0 +1,17 @@
+train: /kaggle/input/visdrone-dataset/VisDrone_Dataset/VisDrone2019-DET-train/images #edit the path for dataset
+val:   /kaggle/input/visdrone-dataset/VisDrone_Dataset/VisDrone2019-DET-val/images  #edit the path for dataset
+
+
+nc: 10
+names:
+  - pedestrian
+  - people
+  - bicycle
+  - car
+  - van
+  - truck
+  - tricycle
+  - awning-tricycle
+  - bus
+  - motor
+  
